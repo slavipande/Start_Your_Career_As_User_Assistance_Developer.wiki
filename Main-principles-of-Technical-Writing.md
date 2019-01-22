@@ -1,4 +1,5 @@
-![Main Principles of Technical Writing](         Start_Your_Career_As_User_Assistance_Developer/1548052757.jpg       )
+# Main Principles of Technical Writing
+![These are the main principles of technical writing](Start_Your_Career_As_User_Assistance_Developer/1548052757.jpg)
 
 Principle #1: Decide whom are your writing for!
 Principle #2: Decide on the information needs of your user
