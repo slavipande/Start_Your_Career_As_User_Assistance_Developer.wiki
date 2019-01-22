@@ -1,4 +1,4 @@
-# Main Principles of Technical Writing
+# The following are the main principles of technical writing
 ![1548052757](https://user-images.githubusercontent.com/46915717/51517099-5e389a80-1e22-11e9-87d2-c6651a06789f.jpg)
 
 Principle #1: Decide whom are your writing for!
